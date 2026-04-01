@@ -1,30 +1,139 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <title>Online Reservation System</title>
+  <title>Online Reservation System - Event#1</title>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="validate.js"></script>
-  <script src="priceCal.js"></script>
+  
+  <style>
+    :root {
+      --primary-color: #1a2a6c;
+      --accent-color: #4a90e2;
+      --bg-soft: #f4f7f6;
+    }
+
+    body {
+      background-color: var(--bg-soft);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      color: #333;
+    }
+
+    .main-container {
+      max-width: 900px;
+      margin: 50px auto;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    }
+
+    /* Navbar Styling */
+    .nav-tabs {
+      border-bottom: 2px solid #eee;
+      margin-bottom: 30px;
+    }
+    .nav-link {
+      color: #888;
+      border: none !important;
+      font-weight: 500;
+      padding: 10px 20px;
+    }
+    .nav-link.active {
+      color: var(--primary-color) !important;
+      border-bottom: 3px solid var(--accent-color) !important;
+      background: none !important;
+    }
+
+    /* Event Content */
+    .event-header {
+      margin-bottom: 30px;
+      border-left: 6px solid var(--primary-color);
+      padding-left: 20px;
+    }
+    .event-title {
+      font-weight: 800;
+      letter-spacing: -1px;
+      color: var(--primary-color);
+      text-transform: uppercase;
+    }
+    
+    .info-card {
+      background: #fafafa;
+      border: 1px solid #f0f0f0;
+      border-radius: 12px;
+      padding: 25px;
+      transition: 0.3s;
+    }
+    .info-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--accent-color);
+    }
+
+    .badge-date {
+      background-color: var(--accent-color);
+      padding: 5px 15px;
+      border-radius: 50px;
+      font-size: 0.85rem;
+      margin-bottom: 10px;
+      display: inline-block;
+      color: white;
+    }
+
+    .btn-book {
+      background-color: var(--primary-color);
+      color: white;
+      border-radius: 50px;
+      padding: 10px 30px;
+      font-weight: 600;
+      transition: 0.3s;
+      text-decoration: none;
+    }
+    .btn-book:hover {
+      background-color: var(--accent-color);
+      color: white;
+      box-shadow: 0 5px 15px rgba(74, 144, 226, 0.4);
+    }
+  </style>
 </head>
 <body>
 
-<div class="container mt-3">
-  <h2>Online Reservation System</h2><br>
-  <ul class="nav nav-tabs">
-    <li class="nav-item">
-      <a class="nav-link" href="index.html">Tickets booking</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link active" href="event1.html">Event#1</a>
-    </li>
-    <li class="nav-item">
-      <a class="nav-link" href="event2.html">Event#2</a>
-    </li>
-  </ul>
-  
+<div class="container">
+  <div class="main-container">
+    <h4 class="text-muted mb-4" style="letter-spacing: 2px;">RESERVATION SYSTEM</h4>
+    
+    <ul class="nav nav-tabs">
+      <li class="nav-item"><a class="nav-link" href="index.html">Tickets booking</a></li>
+      <li class="nav-item"><a class="nav-link active" href="event1.html">Event#1</a></li>
+      <li class="nav-item"><a class="nav-link" href="event2.html">Event#2</a></li>
+    </ul>
+
+    <div class="row align-items-center">
+      <div class="col-md-7">
+        <div class="event-header">
+          <span class="badge-date">LIVE PERFORMANCE</span>
+          <h1 class="event-title display-5">Lisa World<br>Song Tour</h1>
+        </div>
+        
+        <div class="info-card mt-4">
+          <p class="mb-2"><strong>📅 DATE:</strong> 31 November 2030</p>
+          <p class="mb-3"><strong>📍 VENUE:</strong> Bangkok Arena, Thailand</p>
+          <p class="text-muted small">เตรียมพบกับโชว์ระดับโลกที่รวบรวมเทคโนโลยีแสงสีเสียงที่ดีที่สุดแห่งปี 2030</p>
+          <a href="index.html" class="btn btn-book mt-2">BOOK NOW</a>
+        </div>
+      </div>
+
+      <div class="col-md-5 text-center d-none d-md-block">
+        <div style="background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); width: 100%; height: 300px; border-radius: 20px; display: flex; align-items: center; justify-content: center;">
+          <span style="color: white; font-weight: 900; font-size: 3rem; opacity: 0.2;">TOUR</span>
+        </div>
+      </div>
+    </div>
+
+    <footer class="mt-5 text-center text-muted" style="font-size: 0.75rem; letter-spacing: 1px;">
+    </footer>
+  </div>
 </div>
 
 </body>
